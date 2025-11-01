@@ -1,0 +1,51 @@
+{
+  "@@locale": "gu",
+  "appName": "પરિપક્વતા",
+  "welcome": "સ્વાગત છે",
+  "logout": "લૉગ આઉટ",
+  "changeLanguage": "ભાષા બદલો",
+  
+  "home": "હોમ",
+  "reports": "રિપોર્ટ",
+  "dietPlan": "આહાર યોજના",
+  "doctors": "ડૉક્ટરો",
+  "wellbeing": "સુખાકારી",
+  
+  "scanner": "રિપોર્ટ સ્કેનર",
+  "scannerDesc": "તબીબી રિપોર્ટ સ્કેન કરો",
+  "aiGynaecologist": "એઆઈ સ્ત્રીરોગ વિશેષજ્ઞ",
+  "aiDesc": "તાત્કાલિક નિષ્ણાત સલાહ મેળવો",
+  "dietPlanner": "આહાર આયોજક",
+  "dietDesc": "વ્યક્તિગત ભોજન યોજના",
+  "exercise": "કસરત",
+  "exerciseDesc": "સક્રિય અને સ્વસ્થ રહો",
+  "appointments": "મુલાકાતો",
+  "appointmentsDesc": "ડૉક્ટર પરામર્શ બુક કરો",
+  "bookReading": "વાંચન / પુસ્તકો",
+  "bookReadingDesc": "સુખાકારી માટે ભલામણ કરેલ વાંચન",
+  
+  "tipOfTheWeek": "અઠવાડિયાની ટિપ",
+  
+  "mentalHealth": "માનસિક સ્વાસ્થ્ય",
+  "mentalHealthResources": "માનસિક સ્વાસ્થ્ય સંસાધનો",
+  "musicTherapy": "સંગીત ઉપચાર",
+  "calmingMusic": "શાંત સંગીત અને ધ્વનિ ઉપચાર",
+  "meditation": "ધ્યાન",
+  
+  "wellbeingExercises": "સુખાકારી અને કસરતો",
+  "safeActivities": "સ્વસ્થ જીવનશૈલી માટે સુરક્ષિત પ્રવૃત્તિઓ",
+  "yoga": "યોગ",
+  "positionalExercises": "સ્થિતિ કસરતો",
+  "breathingExercises": "શ્વાસ કસરતો",
+  
+  "instructions": "સૂચનાઓ",
+  "safetyNotes": "સલામતી નોંધો",
+  "duration": "અવધિ",
+  "startTimer": "ટાઈમર શરૂ કરો",
+  "pause": "થોભાવો",
+  "resume": "ફરી શરૂ કરો",
+  "stop": "બંધ કરો",
+  
+  "loading": "લોડ થઈ રહ્યું છે...",
+  "pleaseWait": "કૃપા કરીને રાહ જુઓ"
+}

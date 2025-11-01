@@ -1,0 +1,51 @@
+{
+  "@@locale": "pa",
+  "appName": "ਪਰਿਪਕਵਤਾ",
+  "welcome": "ਸੁਆਗਤ ਹੈ",
+  "logout": "ਲਾਗ ਆਉਟ",
+  "changeLanguage": "ਭਾਸ਼ਾ ਬਦਲੋ",
+  
+  "home": "ਮੁੱਖ ਸਫ਼ਾ",
+  "reports": "ਰਿਪੋਰਟਾਂ",
+  "dietPlan": "ਖੁਰਾਕ ਯੋਜਨਾ",
+  "doctors": "ਡਾਕਟਰ",
+  "wellbeing": "ਸਿਹਤਮੰਦ",
+  
+  "scanner": "ਰਿਪੋਰਟ ਸਕੈਨਰ",
+  "scannerDesc": "ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ ਨੂੰ ਸਕੈਨ ਕਰੋ",
+  "aiGynaecologist": "AI ਔਰਤਾਂ ਦੇ ਰੋਗ ਮਾਹਿਰ",
+  "aiDesc": "ਤੁਰੰਤ ਮਾਹਿਰ ਸਲਾਹ ਲਵੋ",
+  "dietPlanner": "ਖੁਰਾਕ ਯੋਜਨਾਕਾਰ",
+  "dietDesc": "ਨਿੱਜੀ ਭੋਜਨ ਯੋਜਨਾਵਾਂ",
+  "exercise": "ਕਸਰਤ",
+  "exerciseDesc": "ਸਰਗਰਮ ਅਤੇ ਸਿਹਤਮੰਦ ਰਹੋ",
+  "appointments": "ਮੁਲਾਕਾਤਾਂ",
+  "appointmentsDesc": "ਡਾਕਟਰੀ ਸਲਾਹ ਬੁੱਕ ਕਰੋ",
+  "bookReading": "ਪੜ੍ਹਨਾ / ਕਿਤਾਬਾਂ",
+  "bookReadingDesc": "ਸਿਹਤ ਲਈ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਪੜ੍ਹਾਈ",
+  
+  "tipOfTheWeek": "ਹਫ਼ਤੇ ਦਾ ਸੁਝਾਅ",
+  
+  "mentalHealth": "ਮਾਨਸਿਕ ਸਿਹਤ",
+  "mentalHealthResources": "ਮਾਨਸਿਕ ਸਿਹਤ ਸਰੋਤ",
+  "musicTherapy": "ਸੰਗੀਤ ਥੈਰੇਪੀ",
+  "calmingMusic": "ਸ਼ਾਂਤ ਕਰਨ ਵਾਲਾ ਸੰਗੀਤ ਅਤੇ ਆਵਾਜ਼ ਥੈਰੇਪੀ",
+  "meditation": "ਸਿਮਰਨ",
+  
+  "wellbeingExercises": "ਸਿਹਤਮੰਦ ਅਤੇ ਕਸਰਤਾਂ",
+  "safeActivities": "ਸਿਹਤਮੰਦ ਜੀਵਨ ਸ਼ੈਲੀ ਲਈ ਸੁਰੱਖਿਅਤ ਗਤੀਵਿਧੀਆਂ",
+  "yoga": "ਯੋਗ",
+  "positionalExercises": "ਸਥਿਤੀ ਅਨੁਸਾਰ ਕਸਰਤਾਂ",
+  "breathingExercises": "ਸਾਹ ਕਸਰਤਾਂ",
+  
+  "instructions": "ਨਿਰਦੇਸ਼",
+  "safetyNotes": "ਸੁਰੱਖਿਆ ਨੋਟਸ",
+  "duration": "ਮਿਆਦ",
+  "startTimer": "ਟਾਈਮਰ ਸ਼ੁਰੂ ਕਰੋ",
+  "pause": "ਰੋਕੋ",
+  "resume": "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ",
+  "stop": "ਬੰਦ ਕਰੋ",
+  
+  "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+  "pleaseWait": "ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ"
+}

@@ -1,0 +1,51 @@
+{
+  "@@locale": "en",
+  "appName": "Paripakvata",
+  "welcome": "Welcome",
+  "logout": "Logout",
+  "changeLanguage": "Change Language",
+  
+  "home": "Home",
+  "reports": "Reports",
+  "dietPlan": "Diet Plan",
+  "doctors": "Doctors",
+  "wellbeing": "Wellbeing",
+  
+  "scanner": "Report Scanner",
+  "scannerDesc": "Scan and analyze medical reports",
+  "aiGynaecologist": "AI Gynaecologist",
+  "aiDesc": "Get instant expert advice",
+  "dietPlanner": "Diet Planner",
+  "dietDesc": "Personalized meal plans",
+  "exercise": "Exercise",
+  "exerciseDesc": "Stay active and healthy",
+  "appointments": "Appointments",
+  "appointmentsDesc": "Book doctor consultations",
+  "bookReading": "Reading / Books",
+  "bookReadingDesc": "Recommended reading for wellness",
+  
+  "tipOfTheWeek": "Tip of the Week",
+  
+  "mentalHealth": "Mental Health",
+  "mentalHealthResources": "Mental Health Resources",
+  "musicTherapy": "Music Therapy",
+  "calmingMusic": "Calming Music & Sound Therapy",
+  "meditation": "Meditation",
+  
+  "wellbeingExercises": "Wellbeing & Exercises",
+  "safeActivities": "Safe activities for a healthy lifestyle",
+  "yoga": "Yoga",
+  "positionalExercises": "Positional Exercises",
+  "breathingExercises": "Breathing Exercises",
+  
+  "instructions": "Instructions",
+  "safetyNotes": "Safety Notes",
+  "duration": "Duration",
+  "startTimer": "Start Timer",
+  "pause": "Pause",
+  "resume": "Resume",
+  "stop": "Stop",
+  
+  "loading": "Loading...",
+  "pleaseWait": "Please wait"
+}

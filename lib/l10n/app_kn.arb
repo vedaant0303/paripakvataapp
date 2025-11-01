@@ -1,0 +1,51 @@
+{
+  "@@locale": "kn",
+  "appName": "ಪರಿಪಕ್ವತಾ",
+  "welcome": "ಸ್ವಾಗತ",
+  "logout": "ಲಾಗ್ ಔಟ್",
+  "changeLanguage": "ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ",
+  
+  "home": "ಮುಖಪುಟ",
+  "reports": "ವರದಿಗಳು",
+  "dietPlan": "ಆಹಾರ ಯೋಜನೆ",
+  "doctors": "ವೈದ್ಯರು",
+  "wellbeing": "ಯೋಗಕ್ಷೇಮ",
+  
+  "scanner": "ವರದಿ ಸ್ಕ್ಯಾನರ್",
+  "scannerDesc": "ವೈದ್ಯಕೀಯ ವರದಿಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+  "aiGynaecologist": "AI ಸ್ತ್ರೀರೋಗತಜ್ಞೆ",
+  "aiDesc": "ತ್ವರಿತ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ",
+  "dietPlanner": "ಆಹಾರ ಯೋಜಕ",
+  "dietDesc": "ವೈಯಕ್ತಿಕ ಊಟದ ಯೋಜನೆಗಳು",
+  "exercise": "ವ್ಯಾಯಾಮ",
+  "exerciseDesc": "ಸಕ್ರಿಯವಾಗಿ ಮತ್ತು ಆರೋಗ್ಯವಾಗಿರಿ",
+  "appointments": "ನೇಮಕಾತಿಗಳು",
+  "appointmentsDesc": "ವೈದ್ಯರ ಸಮಾಲೋಚನೆಗಳನ್ನು ಬುಕ್ ಮಾಡಿ",
+  "bookReading": "ಓದುವಿಕೆ / ಪುಸ್ತಕಗಳು",
+  "bookReadingDesc": "ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ಶಿಫಾರಸು ಮಾಡಿದ ಓದುವಿಕೆ",
+  
+  "tipOfTheWeek": "ವಾರದ ಸಲಹೆ",
+  
+  "mentalHealth": "ಮಾನಸಿಕ ಆರೋಗ್ಯ",
+  "mentalHealthResources": "ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸಂಪನ್ಮೂಲಗಳು",
+  "musicTherapy": "ಸಂಗೀತ ಚಿಕಿತ್ಸೆ",
+  "calmingMusic": "ಶಾಂತಗೊಳಿಸುವ ಸಂಗೀತ ಮತ್ತು ಧ್ವನಿ ಚಿಕಿತ್ಸೆ",
+  "meditation": "ಧ್ಯಾನ",
+  
+  "wellbeingExercises": "ಯೋಗಕ್ಷೇಮ ಮತ್ತು ವ್ಯಾಯಾಮಗಳು",
+  "safeActivities": "ಆರೋಗ್ಯಕರ ಜೀವನಶೈಲಿಗಾಗಿ ಸುರಕ್ಷಿತ ಚಟುವಟಿಕೆಗಳು",
+  "yoga": "ಯೋಗ",
+  "positionalExercises": "ಸ್ಥಾನಿಕ ವ್ಯಾಯಾಮಗಳು",
+  "breathingExercises": "ಉಸಿರಾಟದ ವ್ಯಾಯಾಮಗಳು",
+  
+  "instructions": "ಸೂಚನೆಗಳು",
+  "safetyNotes": "ಸುರಕ್ಷತಾ ಟಿಪ್ಪಣಿಗಳು",
+  "duration": "ಅವಧಿ",
+  "startTimer": "ಟೈಮರ್ ಪ್ರಾರಂಭಿಸಿ",
+  "pause": "ವಿರಾಮ",
+  "resume": "ಮುಂದುವರಿಸಿ",
+  "stop": "ನಿಲ್ಲಿಸಿ",
+  
+  "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+  "pleaseWait": "ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ"
+}

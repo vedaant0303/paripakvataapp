@@ -1,0 +1,51 @@
+{
+  "@@locale": "ur",
+  "appName": "پریپکوتا",
+  "welcome": "خوش آمدید",
+  "logout": "لاگ آؤٹ",
+  "changeLanguage": "زبان تبدیل کریں",
+  
+  "home": "ہوم",
+  "reports": "رپورٹیں",
+  "dietPlan": "غذائی منصوبہ",
+  "doctors": "ڈاکٹرز",
+  "wellbeing": "صحت مندی",
+  
+  "scanner": "رپورٹ سکینر",
+  "scannerDesc": "طبی رپورٹوں کو سکین کریں",
+  "aiGynaecologist": "AI نسائی ماہر",
+  "aiDesc": "فوری ماہر مشورہ حاصل کریں",
+  "dietPlanner": "غذائی منصوبہ ساز",
+  "dietDesc": "ذاتی کھانے کے منصوبے",
+  "exercise": "ورزش",
+  "exerciseDesc": "فعال اور صحت مند رہیں",
+  "appointments": "ملاقاتیں",
+  "appointmentsDesc": "ڈاکٹر سے مشاورت بک کریں",
+  "bookReading": "پڑھنا / کتابیں",
+  "bookReadingDesc": "صحت کے لیے تجویز کردہ مطالعہ",
+  
+  "tipOfTheWeek": "ہفتے کی تجویز",
+  
+  "mentalHealth": "ذہنی صحت",
+  "mentalHealthResources": "ذہنی صحت کے وسائل",
+  "musicTherapy": "موسیقی کا علاج",
+  "calmingMusic": "پرسکون موسیقی اور آواز کا علاج",
+  "meditation": "مراقبہ",
+  
+  "wellbeingExercises": "صحت مندی اور ورزش",
+  "safeActivities": "صحت مند طرز زندگی کے لیے محفوظ سرگرمیاں",
+  "yoga": "یوگا",
+  "positionalExercises": "پوزیشنل ورزشیں",
+  "breathingExercises": "سانس کی ورزشیں",
+  
+  "instructions": "ہدایات",
+  "safetyNotes": "حفاظتی نوٹس",
+  "duration": "مدت",
+  "startTimer": "ٹائمر شروع کریں",
+  "pause": "روکیں",
+  "resume": "دوبارہ شروع کریں",
+  "stop": "بند کریں",
+  
+  "loading": "لوڈ ہو رہا ہے...",
+  "pleaseWait": "براہ کرم انتظار کریں"
+}

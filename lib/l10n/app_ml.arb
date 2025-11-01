@@ -1,0 +1,51 @@
+{
+  "@@locale": "ml",
+  "appName": "പരിപക്വത",
+  "welcome": "സ്വാഗതം",
+  "logout": "ലോഗ് ഔട്ട്",
+  "changeLanguage": "ഭാഷ മാറ്റുക",
+  
+  "home": "ഹോം",
+  "reports": "റിപ്പോർട്ടുകൾ",
+  "dietPlan": "ഭക്ഷണ പദ്ധതി",
+  "doctors": "ഡോക്ടർമാർ",
+  "wellbeing": "ആരോഗ്യം",
+  
+  "scanner": "റിപ്പോർട്ട് സ്കാനർ",
+  "scannerDesc": "മെഡിക്കൽ റിപ്പോർട്ടുകൾ സ്കാൻ ചെയ്യുക",
+  "aiGynaecologist": "AI ഗൈനക്കോളജിസ്റ്റ്",
+  "aiDesc": "ഉടനടി വിദഗ്ദ്ധ ഉപദേശം നേടുക",
+  "dietPlanner": "ഭക്ഷണ ആസൂത്രകൻ",
+  "dietDesc": "വ്യക്തിഗത ഭക്ഷണ പദ്ധതികൾ",
+  "exercise": "വ്യായാമം",
+  "exerciseDesc": "സജീവവും ആരോഗ്യകരവുമായിരിക്കുക",
+  "appointments": "അപ്പോയിന്റ്മെന്റുകൾ",
+  "appointmentsDesc": "ഡോക്ടർ കൺസൾട്ടേഷൻ ബുക്ക് ചെയ്യുക",
+  "bookReading": "വായന / പുസ്തകങ്ങൾ",
+  "bookReadingDesc": "ആരോഗ്യത്തിനുള്ള ശുപാർശ ചെയ്ത വായന",
+  
+  "tipOfTheWeek": "ആഴ്ചയുടെ നുറുങ്ങ്",
+  
+  "mentalHealth": "മാനസികാരോഗ്യം",
+  "mentalHealthResources": "മാനസികാരോഗ്യ വിഭവങ്ങൾ",
+  "musicTherapy": "സംഗീത ചികിത്സ",
+  "calmingMusic": "ശാന്തമാക്കുന്ന സംഗീതവും ശബ്ദ ചികിത്സയും",
+  "meditation": "ധ്യാനം",
+  
+  "wellbeingExercises": "ആരോഗ്യവും വ്യായാമങ്ങളും",
+  "safeActivities": "ആരോഗ്യകരമായ ജീവിതശൈലിയ്ക്കുള്ള സുരക്ഷിത പ്രവർത്തനങ്ങൾ",
+  "yoga": "യോഗ",
+  "positionalExercises": "സ്ഥാനപരമായ വ്യായാമങ്ങൾ",
+  "breathingExercises": "ശ്വസന വ്യായാമങ്ങൾ",
+  
+  "instructions": "നിർദ്ദേശങ്ങൾ",
+  "safetyNotes": "സുരക്ഷാ കുറിപ്പുകൾ",
+  "duration": "കാലയളവ്",
+  "startTimer": "ടൈമർ ആരംഭിക്കുക",
+  "pause": "താൽക്കാലികമായി നിർത്തുക",
+  "resume": "പുനരാരംഭിക്കുക",
+  "stop": "നിർത്തുക",
+  
+  "loading": "ലോഡ് ചെയ്യുന്നു...",
+  "pleaseWait": "ദയവായി കാത്തിരിക്കുക"
+}
